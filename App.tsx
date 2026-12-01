@@ -1,14 +1,13 @@
-import { View, Text } from 'react-native';
+import { View, Text, Button, Alert } from 'react-native';
 
 export default function App() {
   return (
     <View>
-      <View>
-        <Text>MI PERFIL</Text>
-        <Text>Nombre: Cristopher Chacha</Text>
-        <Text>Curso: Segundo BGU</Text>
-        <Text>Especialidad: Desarrollo de Software</Text>
-      </View>
+      <Text>Presiona el botón para despedirte</Text>
+      <Button
+        title="Despedirme"
+        onPress={() => Alert.alert('¡Hasta luego!')}
+      />
     </View>
   );
 }
