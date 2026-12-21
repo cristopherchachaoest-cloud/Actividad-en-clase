@@ -4,33 +4,29 @@ export default function App() {
   return (
     <View style={styles.container}>
       <View style={styles.tarjeta}>
-        <Text style={styles.titulo}>
-          Nombre Institución: Unidad Educativa Técnico Salesiano
-        </Text>
-        <Text style={styles.subtitulo}>
-          ¡Bienvenido al reto 1 y ejercicio 5!
-        </Text>
+        <Text style={styles.titulo}>MI AGENDA</Text>
+        <Text style={styles.subtitulo}>Cristopher Chacha</Text>
 
         <View style={styles.menu}>
           <View style={styles.botonWrapper}>
             <Button
-              title="Oferta Académica"
+              title="Clases"
               color="#1b7fa3"
-              onPress={() => Alert.alert('Oferta académica', 'Informática')}
+              onPress={() => Alert.alert('Clases', 'Aplicaciones móviles')}
             />
           </View>
           <View style={styles.botonWrapper}>
             <Button
-              title="Horarios"
+              title="Actividades"
               color="#1b7fa3"
-              onPress={() => Alert.alert('Horarios', '7:00 am - 1:25 pm')}
+              onPress={() => Alert.alert('Actividades', 'Práctica de React Native')}
             />
           </View>
           <View style={styles.botonWrapper}>
             <Button
-              title="Contacto"
+              title="Recordatorios"
               color="#1b7fa3"
-              onPress={() => Alert.alert('Contacto', '0999684091')}
+              onPress={() => Alert.alert('Recordatorios', 'Acabar el deber')}
             />
           </View>
         </View>
@@ -57,7 +53,7 @@ const styles = StyleSheet.create({
   },
   titulo: {
     color: '#FFFFFF',
-    fontSize: 20,
+    fontSize: 24,
     fontWeight: 'bold',
     textAlign: 'center',
   },
@@ -66,7 +62,7 @@ const styles = StyleSheet.create({
     fontSize: 16,
     fontWeight: '500',
     textAlign: 'center',
-    marginTop: 6,
+    marginTop: 4,
     marginBottom: 18,
   },
   menu: {
