@@ -4,13 +4,31 @@ export default function App() {
   return (
     <View style={styles.container}>
       <View style={styles.tarjeta}>
-        <Text style={styles.texto}>Presiona el botón para despedirte</Text>
-        <View style={styles.botonWrapper}>
-          <Button
-            title="Despedirme"
-            color="#1b7fa3"
-            onPress={() => Alert.alert('¡Hasta luego!')}
-          />
+        <Text style={styles.titulo}>EDUAPP</Text>
+        <Text style={styles.subtitulo}>Menú principal</Text>
+
+        <View style={styles.menu}>
+          <View style={styles.botonWrapper}>
+            <Button
+              title="Mis cursos"
+              color="#1b7fa3"
+              onPress={() => Alert.alert('Cursos', 'Aquí estarán tus cursos')}
+            />
+          </View>
+          <View style={styles.botonWrapper}>
+            <Button
+              title="Tareas"
+              color="#1b7fa3"
+              onPress={() => Alert.alert('Tareas', 'Aquí estarán tus tareas')}
+            />
+          </View>
+          <View style={styles.botonWrapper}>
+            <Button
+              title="Perfil"
+              color="#1b7fa3"
+              onPress={() => Alert.alert('Perfil', 'Aquí estará tu perfil')}
+            />
+          </View>
         </View>
       </View>
     </View>
@@ -32,13 +50,24 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     padding: 20,
     alignItems: 'center',
-    gap: 16,
   },
-  texto: {
+  titulo: {
     color: '#FFFFFF',
-    fontSize: 18,
-    fontWeight: '600',
+    fontSize: 24,
+    fontWeight: 'bold',
     textAlign: 'center',
+  },
+  subtitulo: {
+    color: '#FFFFFF',
+    fontSize: 16,
+    fontWeight: '500',
+    textAlign: 'center',
+    marginTop: 4,
+    marginBottom: 18,
+  },
+  menu: {
+    width: '100%',
+    gap: 10,
   },
   botonWrapper: {
     width: '100%',
