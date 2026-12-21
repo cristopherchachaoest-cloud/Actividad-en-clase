@@ -4,29 +4,33 @@ export default function App() {
   return (
     <View style={styles.container}>
       <View style={styles.tarjeta}>
-        <Text style={styles.titulo}>EDUAPP</Text>
-        <Text style={styles.subtitulo}>Menú principal</Text>
+        <Text style={styles.titulo}>
+          Nombre Institución: Unidad Educativa Técnico Salesiano
+        </Text>
+        <Text style={styles.subtitulo}>
+          ¡Bienvenido al reto 1 y ejercicio 5!
+        </Text>
 
         <View style={styles.menu}>
           <View style={styles.botonWrapper}>
             <Button
-              title="Mis cursos"
+              title="Oferta Académica"
               color="#1b7fa3"
-              onPress={() => Alert.alert('Cursos', 'Aquí estarán tus cursos')}
+              onPress={() => Alert.alert('Oferta académica', 'Informática')}
             />
           </View>
           <View style={styles.botonWrapper}>
             <Button
-              title="Tareas"
+              title="Horarios"
               color="#1b7fa3"
-              onPress={() => Alert.alert('Tareas', 'Aquí estarán tus tareas')}
+              onPress={() => Alert.alert('Horarios', '7:00 am - 1:25 pm')}
             />
           </View>
           <View style={styles.botonWrapper}>
             <Button
-              title="Perfil"
+              title="Contacto"
               color="#1b7fa3"
-              onPress={() => Alert.alert('Perfil', 'Aquí estará tu perfil')}
+              onPress={() => Alert.alert('Contacto', '0999684091')}
             />
           </View>
         </View>
@@ -53,7 +57,7 @@ const styles = StyleSheet.create({
   },
   titulo: {
     color: '#FFFFFF',
-    fontSize: 24,
+    fontSize: 20,
     fontWeight: 'bold',
     textAlign: 'center',
   },
@@ -62,7 +66,7 @@ const styles = StyleSheet.create({
     fontSize: 16,
     fontWeight: '500',
     textAlign: 'center',
-    marginTop: 4,
+    marginTop: 6,
     marginBottom: 18,
   },
   menu: {
